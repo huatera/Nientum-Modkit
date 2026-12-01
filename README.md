@@ -17,6 +17,7 @@
 | `NientumBypass` | 1.1.0 | 版本绕过 + 谱面扫描工具（研究用） | — |
 | `NientumPathProbe` | 1.0.0 | 输出 BepInEx、运行时和 Doorstop 路径信息（诊断用） | — |
 | `NientumResourceProbe` | 3.1.0 | 枚举游戏已初始化的 Addressables 资源位置（只读模式） | — |
+| `NientumSniffer` | 1.1.0 | 输出 API 请求与响应的脱敏元数据和 JSON 结构（诊断用） | — |
 
 ### 快捷键总表
 
@@ -157,7 +158,7 @@ FMOD 的 pitch 同步改变播放速度和 timeline 推进，因此谱面时间�
 
 启动约 6 秒后枚举**游戏已经初始化**的 Addressables locators，并在 BepInEx 根目录写入 `nientum_probe_full.csv` 和 `nientum_probe_failed.csv`。默认不调用 Addressables 初始化、不加载资源，也不扫描 `StreamingAssets` 裸 AssetBundle；如果游戏尚未初始化 locators，插件会记录提示并停止。这样可避免插件为获取目录而触发远程 catalog 初始化。资源键和 InternalId 仍可能包含本机路径或远端地址，报告应保留在本地，分享前先检查。
 
-完整源码、依赖准备和限制见 [`docs/probe-plugins.md`](docs/probe-plugins.md)。网络请求 Sniffer 未收录：原始实现会记录认证头、设备标识、请求正文及响应正文，因此不适合直接发布或默认使用。本仓库不包含 HAR、抓包日志或真实令牌。
+完整源码、依赖准备和限制见 [`docs/probe-plugins.md`](docs/probe-plugins.md)。`NientumSniffer` 是脱敏诊断版本，只输出 endpoint、请求方法、头字段是否存在、正文长度、JSON 形状和响应状态，不输出查询参数、凭据、设备标识或正文值。本仓库不包含 HAR、抓包日志或真实令牌。
 
 ---
 
@@ -349,6 +350,7 @@ src/
   NientumBypass/            版本绕过 + 谱面扫描
   NientumPathProbe/         BepInEx 与运行时路径诊断
   NientumResourceProbe/     已初始化 Addressables 目录探测
+  NientumSniffer/           API 元数据与 JSON 结构诊断
 docs/
   nientum_pattern_report.txt   谱面扫描报告
 ```
