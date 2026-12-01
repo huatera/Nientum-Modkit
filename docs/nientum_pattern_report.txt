@@ -1,0 +1,420 @@
+﻿# Nientum Pattern Scan
+# generated: 2026-12-02 01:53:41
+# stageKey | partNum | patternName | Normal | Hard | Extreme
+
+ | 0 |  | - | - | -
+ | 0 |  | - | - | -
+ | 0 |  | - | - | -
+ | 0 |  | - | - | -
+ | 0 |  | - | - | -
+ | 0 |  | - | - | -
+ | 0 |  | - | - | -
+ | 0 |  | - | - | -
+ | 0 |  | - | - | -
+ | 0 |  | - | - | -
+ | 0 |  | - | - | -
+ | 0 |  | - | - | -
+ | 0 |  | - | - | -
+ | 0 |  | - | - | -
+ | 0 |  | - | - | -
+ | 0 |  | - | - | -
+ | 0 |  | - | - | -
+ | 0 |  | - | - | -
+ | 0 |  | - | - | -
+ | 0 |  | - | - | -
+ | 0 |  | - | - | -
+ | 0 |  | - | - | -
+ | 0 |  | - | - | -
+ | 0 |  | - | - | -
+ | 0 |  | - | - | -
+ | 0 |  | - | - | -
+ | 0 |  | - | - | -
+ | 0 |  | - | - | -
+ | 0 |  | - | - | -
+ | 0 |  | - | - | -
+ | 0 |  | - | - | -
+ | 0 |  | - | - | -
+ | 0 |  | - | - | -
+ | 0 |  | - | - | -
+ | 0 |  | - | - | -
+ | 0 |  | - | - | -
+ | 0 |  | - | - | -
+ | 0 | Liora_Act1St5a1 | Y | Y | -
+ | 0 | Liora_Act1St5a2 | Y | Y | -
+ | 0 | Liora_Act1St5a3 | Y | Y | -
+Act0Directorsong | 1 |  | - | - | -
+Act0Lobbysong | 1 | Liora_Act0St0 | Y | - | -
+Act0St0AUniverse | 1 |  | - | - | -
+Act0St0AUniverse | 10 | Liora_Act0St0Aa7Universe | Y | Y | -
+Act0St0AUniverse | 11 | Liora_Act0St0Aa8Universe | Y | Y | -
+Act0St0AUniverse | 12 |  | - | - | -
+Act0St0AUniverse | 2 | Liora_Act0St0Ad0Universe | Y | Y | -
+Act0St0AUniverse | 3 | Liora_Act0St0Aa1Universe | Y | Y | -
+Act0St0AUniverse | 4 | Liora_Act0St0Aa2Universe | Y | Y | -
+Act0St0AUniverse | 5 | Liora_Act0St0Aa3Universe | Y | Y | -
+Act0St0AUniverse | 6 | Liora_Act0St0Aa4Universe | Y | Y | -
+Act0St0AUniverse | 7 | Liora_Act0St0Aa5Universe | Y | Y | -
+Act0St0AUniverse | 8 | Liora_Act0St0Ad5Universe | Y | Y | -
+Act0St0AUniverse | 9 | Liora_Act0St0Aa6Universe | Y | Y | -
+Act0St0BUniverse | 1 |  | - | - | -
+Act0St0BUniverse | 2 | Liora_Act0St0Bd0Universe | Y | Y | -
+Act0St0BUniverse | 3 | Liora_Act0St0Ba1Universe | Y | Y | -
+Act0St0BUniverse | 4 | Liora_Act0St0Ba2Universe | Y | Y | -
+Act0St0BUniverse | 5 | Liora_Act0St0Ba3Universe | Y | Y | -
+Act0St0BUniverse | 6 | Liora_Act0St0Bd3Universe | Y | Y | -
+Act0St0Smalltheater | 1 |  | - | - | -
+Act0St0Smalltheater | 2 | Liora_Act0St0d0Smalltheater | Y | Y | -
+Act0St0Smalltheater | 3 | Liora_Act0St0a1Smalltheater | Y | - | -
+Act0St0Smalltheater | 4 | Liora_Act0St0d1Smalltheater | Y | Y | -
+Act0St1 | 1 |  | - | - | -
+Act0St1 | 10 | Liora_Act0St1a5 | Y | Y | -
+Act0St1 | 2 | Liora_Act0St1d0 | Y | Y | -
+Act0St1 | 3 | Liora_Act0St1a1 | Y | - | -
+Act0St1 | 4 | Liora_Act0St1d12 | Y | Y | -
+Act0St1 | 5 | Liora_Act0St1a2 | Y | - | -
+Act0St1 | 6 | Liora_Act0St1d12 | Y | Y | -
+Act0St1 | 7 | Liora_Act0St1a3 | Y | Y | -
+Act0St1 | 8 | Liora_Act0St1d3 | Y | Y | -
+Act0St1 | 9 | Liora_Act0St1d4 | Y | Y | -
+Act0St2 | 1 | Liora_Act0St2a1 | Y | - | -
+Act0St2 | 2 | Liora_Act0St2d1 | Y | - | -
+Act1St1 | 1 | Liora_Act1St1a1 | Y | Y | -
+Act1St1 | 2 | Liora_Act1St1d1 | Y | Y | -
+Act1St1 | 3 | Liora_Act1St1a2 | Y | Y | -
+Act1St1 | 4 | Liora_Act1St1d2 | Y | Y | -
+Act1St2 | 1 | Liora_Act1St2d0 | Y | Y | -
+Act1St2 | 2 | Liora_Act1St2a1 | Y | Y | -
+Act1St2 | 3 | Liora_Act1St2d1 | Y | Y | -
+Act1St2 | 4 | Liora_Act1St2a2 | Y | Y | -
+Act1St2 | 5 | Liora_Act1St2d2 | Y | Y | -
+Act1St3First | 1 | Liora_Act1St3a1 | Y | Y | -
+Act1St3First | 2 | Liora_Act1St3d1first | Y | Y | -
+Act1St3First | 3 | Liora_Act1St3a2 | Y | Y | -
+Act1St3First | 4 | Liora_Act1St3d2first | Y | Y | -
+Act1St3First | 5 | Liora_Act1St3a3 | Y | Y | -
+Act1St3First | 6 | Liora_Act1St3d3 | Y | Y | -
+Act1St3Second | 1 | Liora_Act1St3a1 | Y | Y | -
+Act1St3Second | 2 | Liora_Act1St3d1Second | Y | Y | -
+Act1St3Second | 3 | Liora_Act1St3a2 | Y | Y | -
+Act1St3Second | 4 | Liora_Act1St3d2Second | Y | Y | -
+Act1St3Second | 5 | Liora_Act1St3a3 | Y | Y | -
+Act1St3Second | 6 | Liora_Act1St3d3 | Y | Y | -
+Act1St4First | 1 | Liora_Act1St4d0first | Y | Y | -
+Act1St4First | 2 | Liora_Act1St4a1 | Y | Y | -
+Act1St4First | 3 | Liora_Act1St4d1 | Y | Y | -
+Act1St4First | 4 | Liora_Act1St4a2 | Y | Y | -
+Act1St4First | 5 | Liora_Act1St4d2 | Y | Y | -
+Act1St4First | 6 | Liora_Act1St4a3 | Y | Y | -
+Act1St4First | 7 | Liora_Act1St4d3 | Y | Y | -
+Act1St4First | 8 | Liora_Act1St5d3first | Y | Y | -
+Act1St4Second | 1 | Liora_Act1St4d0Second | Y | Y | -
+Act1St4Second | 2 | Liora_Act1St4a1 | Y | Y | -
+Act1St4Second | 3 | Liora_Act1St4d1 | Y | Y | -
+Act1St4Second | 4 | Liora_Act1St4a2 | Y | Y | -
+Act1St4Second | 5 | Liora_Act1St4d2 | Y | Y | -
+Act1St4Second | 6 | Liora_Act1St4a3 | Y | Y | -
+Act1St4Second | 7 | Liora_Act1St4d3 | Y | Y | -
+Act1St5Second | 1 | Liora_Act1St5a1 | Y | Y | -
+Act1St5Second | 2 | Liora_Act1St5a2 | Y | Y | -
+Act1St5Second | 3 | Liora_Act1St5a3 | Y | Y | -
+Act1St5Second | 4 | Liora_Act1St5d3Second | Y | Y | -
+Act2St1 | 1 | Liora_Act2St1d0 | Y | Y | -
+Act2St1 | 2 | Liora_Act2St1a1 | Y | Y | -
+Act2St1 | 3 | Liora_Act2St1d1 | Y | Y | -
+Act2St1 | 4 | Liora_Act2St1a2 | Y | Y | -
+Act2St1 | 5 | Liora_Act2St1d2 | Y | Y | -
+Act2St2 | 1 | Liora_Act2St2a1 | Y | Y | -
+Act2St2 | 2 | Liora_Act2St2d1 | Y | Y | -
+Act2St2 | 3 | Liora_Act2St2a2 | Y | Y | -
+Act2St2 | 4 | Liora_Act2St2a3 | Y | Y | -
+Act2St2 | 5 | Liora_Act2St2d3 | Y | Y | -
+Act2St3 | 1 | Liora_Act2St3d0 | Y | Y | -
+Act2St3 | 2 | Liora_Act2St3a1 | Y | Y | -
+Act2St3 | 3 | Liora_Act2St3d1 | Y | Y | -
+Act2St3 | 4 | Liora_Act2St3a2 | Y | Y | -
+Act2St3 | 5 | Liora_Act2St3d2 | Y | Y | -
+Act2St3 | 6 | Liora_Act2St3a3 | Y | Y | -
+Act2St3 | 7 | Liora_Act2St3d3 | Y | Y | -
+Act2St4First | 1 | Liora_Act2St4d0 | Y | Y | -
+Act2St4First | 2 | Liora_Act2St4a1 | Y | Y | -
+Act2St4First | 3 | Liora_Act2St4d1 | Y | Y | -
+Act2St4First | 4 | Liora_Act2St4a2 | Y | Y | -
+Act2St4First | 5 | Liora_Act2St4a3 | Y | Y | -
+Act2St4First | 6 | Liora_Act2St4d3first | Y | Y | -
+Act2St4Second | 1 | Liora_Act2St4d0 | Y | Y | -
+Act2St4Second | 2 | Liora_Act2St4a1 | Y | Y | -
+Act2St4Second | 3 | Liora_Act2St4d1 | Y | Y | -
+Act2St4Second | 4 | Liora_Act2St4a2Second | Y | Y | -
+Act2St4Second | 5 | Liora_Act2St4a3Second | Y | Y | -
+Act2St4Second | 6 | Liora_Act2St4d3Second | Y | Y | -
+Act3St1 | 1 | Liora_Act3St1d0 | Y | Y | -
+Act3St1 | 2 | Liora_Act3St1a1 | Y | Y | -
+Act3St1 | 3 | Liora_Act3St1d1 | Y | Y | -
+Act3St1 | 4 | Liora_Act3St1a2 | Y | Y | -
+Act3St1 | 5 | Liora_Act3St1d2 | Y | Y | -
+Act3St1 | 6 |  | - | - | -
+Act3St2 | 1 | Liora_Act3St2d0 | Y | Y | -
+Act3St2 | 2 | Liora_Act3St2a1 | Y | Y | -
+Act3St2 | 3 | Liora_Act3St2d1 | Y | Y | -
+Act3St2 | 4 | Liora_Act3St2a2 | Y | Y | -
+Act3St2 | 5 | Liora_Act3St2d2 | Y | Y | -
+Act3St2 | 6 | Liora_Act3St2a3 | Y | Y | -
+Act3St2 | 7 | Liora_Act3St2d3 | Y | Y | -
+Act3St3 | 1 | Liora_Act3St3d0 | Y | Y | -
+Act3St3 | 2 | Liora_Act3St3a1 | Y | Y | -
+Act3St3 | 3 | Liora_Act3St3a2 | Y | Y | -
+Act3St3 | 4 | Liora_Act3St3a3 | Y | Y | -
+Act3St3 | 5 | Liora_Act3St3d3 | Y | Y | -
+Act3St4First | 1 | Liora_Act3St4d0first | Y | Y | -
+Act3St4First | 2 | Liora_Act3St4a1first | Y | Y | -
+Act3St4First | 3 | Liora_Act3St4d1first | Y | Y | -
+Act3St4First | 4 | Liora_Act3St4a2first | Y | Y | -
+Act3St4First | 5 | Liora_Act3St4d2first | Y | Y | -
+Act3St4First | 6 | Liora_Act3St4a3first | Y | Y | -
+Act3St4First | 7 | Liora_Act3St4d3first | Y | Y | -
+Act3St4Second | 1 | Liora_Act3St4d0first | Y | Y | -
+Act3St4Second | 2 | Liora_Act3St4a1first | Y | Y | -
+Act3St4Second | 3 | Liora_Act3St4d1first | Y | Y | -
+Act3St4Second | 4 | Liora_Act3St4a2first | Y | Y | -
+Act3St4Second | 5 | Liora_Act3St4d2first | Y | Y | -
+Act3St4Second | 6 | Liora_Act3St4a3Second | Y | Y | -
+Act3St4Second | 7 | Liora_Act3St4d3Second | Y | Y | -
+Act3St4Second | 8 | Liora_Act3St4d4Second | Y | Y | -
+Act4St1 | 1 | Liora_Act4St1a1 | Y | Y | -
+Act4St1 | 2 | Liora_Act4St1d1 | Y | Y | -
+Act4St1 | 3 | Liora_Act4St1a2 | Y | Y | -
+Act4St1 | 4 | Liora_Act4St1d2 | Y | Y | -
+Act4St2 | 1 | Liora_Act4St2a1 | Y | Y | -
+Act4St2 | 2 | Liora_Act4St2d1 | Y | Y | -
+Act4St2 | 3 | Liora_Act4St2a2 | Y | Y | -
+Act4St2 | 4 | Liora_Act4St2d2 | Y | Y | -
+Act4St2 | 5 | Liora_Act4St2a3 | Y | Y | -
+Act4St2 | 6 | Liora_Act4St2d3 | Y | Y | -
+Act4St3First | 1 | Liora_Act4St3d0 | Y | Y | -
+Act4St3First | 2 | Liora_Act4St3a1 | Y | Y | -
+Act4St3First | 3 | Liora_Act4St3a2 | Y | Y | -
+Act4St3First | 4 | Liora_Act4St3a3first | Y | Y | -
+Act4St3First | 5 | Liora_Act4St3d3 | Y | Y | -
+Act4St3First | 6 | Liora_Act4St3d4First | Y | Y | -
+Act4St3First | 7 |  | - | - | -
+Act4St3Second | 1 | Liora_Act4St3d0 | Y | Y | -
+Act4St3Second | 2 | Liora_Act4St3a1 | Y | Y | -
+Act4St3Second | 3 | Liora_Act4St3a2 | Y | Y | -
+Act4St3Second | 4 | Liora_Act4St3a3Second | Y | Y | -
+Act4St3Second | 5 | Liora_Act4St3d3 | Y | Y | -
+Act4St3Second | 6 | Liora_Act4St3d4Second | Y | Y | -
+Act4St3Second | 7 |  | - | - | -
+Act5St1 | 1 | Liora_Act5St1a1 | Y | Y | -
+Act5St1 | 2 | Liora_Act5St1d1 | Y | Y | -
+Act5St1 | 3 | Liora_Act5St1a2 | Y | Y | -
+Act5St1 | 4 | Liora_Act5St1d2 | Y | Y | -
+Act5St1 | 5 | Liora_Act5St1a3 | Y | Y | -
+Act5St2 | 1 | Liora_Act5St2d0 | Y | Y | -
+Act5St2 | 2 | Liora_Act5St2a1 | Y | Y | -
+Act5St2 | 3 | Liora_Act5St2d1 | Y | Y | -
+Act5St2 | 4 | Liora_Act5St2a2 | Y | Y | -
+Act5St2 | 5 | Liora_Act5St2d2 | Y | Y | -
+Act5St2 | 6 | Liora_Act5St2a3 | Y | Y | -
+Act5St2 | 7 | Liora_Act5St2d3 | Y | Y | -
+Act5St3First | 1 | Liora_Act5St3d0 | Y | Y | -
+Act5St3First | 2 | Liora_Act5St3a1 | Y | Y | -
+Act5St3First | 3 | Liora_Act5St3d1 | Y | Y | -
+Act5St3First | 4 | Liora_Act5St3a2 | Y | Y | -
+Act5St3First | 5 | Liora_Act5St3a3 | Y | Y | -
+Act5St3First | 6 | Liora_Act5St3a4 | Y | Y | -
+Act5St3First | 7 | Liora_Act5St3d4 | Y | Y | -
+Act5St3First | 8 |  | - | - | -
+Act5St3Second | 1 | Liora_Act5St3d0 | Y | Y | -
+Act5St3Second | 2 | Liora_Act5St3a1 | Y | Y | -
+Act5St3Second | 3 | Liora_Act5St3d1 | Y | Y | -
+Act5St3Second | 4 | Liora_Act5St3a2 | Y | Y | -
+Act5St3Second | 5 | Liora_Act5St3a3 | Y | Y | -
+Act5St3Second | 6 | Liora_Act5St3a4Second | Y | Y | -
+Act5St3Second | 7 | Liora_Act5St3d4Second | Y | Y | -
+Act5St3Second | 8 |  | - | - | -
+Act5St4 | 1 | Liora_Act5St4a1 | Y | Y | -
+Act5St4 | 2 | Liora_Act5St4d1 | Y | Y | -
+Act5St4 | 3 | Liora_Act5St4a2 | Y | Y | -
+Act5St4 | 4 | Liora_Act5St4d2 | Y | Y | -
+Act5St4 | 5 | Liora_Act5St4a3 | Y | Y | -
+Act5St4 | 6 |  | - | - | -
+Act5St5 | 1 |  | - | - | -
+Act5St5 | 2 | Liora_Act5St5d0 | Y | Y | -
+Act5St5 | 3 | Liora_Act5St5a1 | Y | Y | -
+Act5St5 | 4 | Liora_Act5St5d1 | Y | Y | -
+Act5St5 | 5 | Liora_Act5St5a2 | Y | Y | -
+Act5St5 | 6 | Liora_Act5St5d2a | Y | Y | -
+Act5St5 | 7 | Liora_Act5St5d2b | Y | Y | -
+Act5St5 | 8 | Liora_Act5St5a3 | Y | Y | -
+Act5St5 | 9 | Liora_Act5St5d3 | Y | Y | -
+Act6St1First | 1 | Liora_Act6St1a1 | Y | Y | -
+Act6St1First | 2 | Liora_Act6St1d1 | Y | Y | -
+Act6St1First | 3 | Liora_Act6St1a2 | Y | Y | -
+Act6St1First | 4 | Liora_Act6St1d2 | Y | Y | -
+Act6St1First | 5 | Liora_Act6St1a3 | Y | Y | -
+Act6St1First | 6 | Liora_Act6St1d3First | Y | Y | -
+Act6St1First | 7 |  | - | - | -
+Act6St1Second | 1 | Liora_Act6St1a1 | Y | Y | -
+Act6St1Second | 2 | Liora_Act6St1d1 | Y | Y | -
+Act6St1Second | 3 | Liora_Act6St1a2 | Y | Y | -
+Act6St1Second | 4 | Liora_Act6St1d2 | Y | Y | -
+Act6St1Second | 5 | Liora_Act6St1a3 | Y | Y | -
+Act6St1Second | 6 | Liora_Act6St1d3Second | Y | Y | -
+Act6St1Second | 7 |  | - | - | -
+Act7St1 | 1 | Liora_Act7St1a1 | Y | Y | -
+Act7St1 | 2 | Liora_Act7St1d1 | Y | Y | -
+Act7St1 | 3 | Liora_Act7St1a2 | Y | Y | -
+Act7St1 | 4 | Liora_Act7St1d2 | Y | Y | -
+Act7St1 | 5 | Liora_Act7St1a3 | Y | Y | -
+Act7St1 | 6 | Liora_Act7St1d3 | Y | Y | -
+Act7St1 | 7 | Liora_Act7St1a4 | Y | Y | -
+Act7St1 | 8 | Liora_Act7St1d4 | Y | Y | -
+Act7St1 | 9 |  | - | - | -
+Act7St2 | 1 | Liora_Act7St2d0 | Y | Y | -
+Act7St2 | 2 | Liora_Act7St2a1 | Y | Y | -
+Act7St2 | 3 | Liora_Act7St2d1 | Y | Y | -
+Act7St2 | 4 | Liora_Act7St2a2 | Y | Y | -
+Act7St2 | 5 | Liora_Act7St2d2 | Y | Y | -
+Act7St2 | 6 | Liora_Act7St2a3 | Y | Y | -
+Act7St2 | 7 | Liora_Act7St2d3 | Y | Y | -
+Act7St3 | 1 | Liora_Act7St3d0 | Y | Y | -
+Act7St3 | 2 | Liora_Act7St3a1 | Y | Y | -
+Act7St3 | 3 | Liora_Act7St3d1 | Y | Y | -
+Act7St3 | 4 | Liora_Act7St3a2 | Y | Y | -
+Act7St3 | 5 | Liora_Act7St3d2 | Y | Y | -
+Act7St3 | 6 | Liora_Act7St3a3 | Y | Y | -
+Act7St3 | 7 | Liora_Act7St3d3 | Y | Y | -
+Act7St4 | 1 | Liora_Act7St4a1 | Y | Y | -
+Act7St4 | 2 | Liora_Act7St4d1 | Y | Y | -
+Act7St4 | 3 | Liora_Act7St4a2 | Y | Y | -
+Act7St4 | 4 | Liora_Act7St4d2 | Y | Y | -
+Act7St4 | 5 | Liora_Act7St4a3 | Y | Y | -
+Act7St4 | 6 |  | - | - | -
+Act7St5First | 1 |  | - | - | -
+Act7St5First | 10 | Liora_Act7St5d4a | Y | Y | -
+Act7St5First | 11 | Liora_Act7St5d4b | Y | Y | -
+Act7St5First | 12 |  | - | - | -
+Act7St5First | 2 | Liora_Act7St5d0 | Y | Y | -
+Act7St5First | 3 | Liora_Act7St5a1 | Y | Y | -
+Act7St5First | 4 | Liora_Act7St5d1 | Y | Y | -
+Act7St5First | 5 | Liora_Act7St5a2 | Y | Y | -
+Act7St5First | 6 | Liora_Act7St5d2 | Y | Y | -
+Act7St5First | 7 | Liora_Act7St5a3 | Y | Y | -
+Act7St5First | 8 | Liora_Act7St5d3a | Y | Y | -
+Act7St5First | 9 | Liora_Act7St5d3b | Y | Y | -
+Act7St5Second | 1 |  | - | - | -
+Act7St5Second | 10 | Liora_Act7St5d4a | Y | Y | -
+Act7St5Second | 11 | Liora_Act7St5d4b | Y | Y | -
+Act7St5Second | 12 |  | - | - | -
+Act7St5Second | 2 | Liora_Act7St5d0 | Y | Y | -
+Act7St5Second | 3 | Liora_Act7St5a1 | Y | Y | -
+Act7St5Second | 4 | Liora_Act7St5d1 | Y | Y | -
+Act7St5Second | 5 | Liora_Act7St5a2 | Y | Y | -
+Act7St5Second | 6 | Liora_Act7St5d2 | Y | Y | -
+Act7St5Second | 7 | Liora_Act7St5a3 | Y | Y | -
+Act7St5Second | 8 | Liora_Act7St5d3a | Y | Y | -
+Act7St5Second | 9 | Liora_Act7St5d3b | Y | Y | -
+Act8St1 | 1 | Liora_Act8St1a1 | Y | Y | -
+Act8St1 | 2 | Liora_Act8St1d1 | Y | Y | -
+Act8St1 | 3 | Liora_Act8St1a2 | Y | Y | -
+Act8St1 | 4 | Liora_Act8St1d2 | Y | Y | -
+Act8St1 | 5 | Liora_Act8St1a3 | Y | Y | -
+Act8St1 | 6 | Liora_Act8St1d3 | Y | Y | -
+Act8St1 | 7 | Liora_Act8St1a4 | Y | Y | -
+Act8St1 | 8 | Liora_Act8St1d4 | Y | Y | -
+Act8St2 | 1 | Liora_Act8St2a0 | Y | Y | -
+Act8St2 | 2 | Liora_Act8St2a1 | Y | Y | -
+Act8St2 | 3 | Liora_Act8St2a2 | Y | Y | -
+Act8St2 | 4 | Liora_Act8St2a3 | Y | Y | -
+Act8St2 | 5 | Liora_Act8St2a4a | Y | Y | -
+Act8St2 | 6 | Liora_Act8St2a4b | Y | Y | -
+Act8St2 | 7 |  | - | - | -
+Act9St1 | 1 | Liora_Act9St1d0 | Y | Y | -
+Act9St1 | 2 | Liora_Act9St1a1 | Y | Y | -
+Act9St1 | 3 | Liora_Act9St1d1 | Y | Y | -
+Act9St1 | 4 | Liora_Act9St1a2 | Y | Y | -
+Act9St1 | 5 | Liora_Act9St1d2 | Y | Y | -
+Act9St1 | 6 | Liora_Act9St1a3 | Y | Y | -
+Act9St1 | 7 | Liora_Act9St1d3first | Y | Y | -
+Act9St2 | 1 |  | - | - | -
+Act9St2 | 10 | Liora_Act9St2d4first | Y | Y | -
+Act9St2 | 11 | Liora_Act9St2d5 | Y | Y | -
+Act9St2 | 12 |  | - | - | -
+Act9St2 | 2 | Liora_Act9St2d0 | Y | Y | -
+Act9St2 | 3 | Liora_Act9St2a1 | Y | Y | -
+Act9St2 | 4 | Liora_Act9St2d1 | Y | Y | -
+Act9St2 | 5 | Liora_Act9St2a2 | Y | Y | -
+Act9St2 | 6 | Liora_Act9St2d2 | Y | Y | -
+Act9St2 | 7 | Liora_Act9St2a3 | Y | Y | -
+Act9St2 | 8 | Liora_Act9St2d3 | Y | Y | -
+Act9St2 | 9 | Liora_Act9St2a4 | Y | Y | -
+ActTSt1 | 1 |  | - | - | -
+ActTSt1 | 2 | Liora_ActTSt1a1 | Y | Y | -
+ActTSt1 | 3 | Liora_ActTSt1d1 | Y | Y | -
+ActTSt1 | 4 | Liora_ActTSt1a2 | Y | Y | -
+ActTSt1 | 5 | Liora_ActTSt1d2 | Y | Y | -
+ActTSt1 | 6 | Liora_ActTSt1a3 | Y | Y | -
+ActTSt2Loop | 1 | Liora_ActTSt2d0 | Y | Y | -
+ActTSt2Loop | 10 | Liora_ActTSt2d5Loop | Y | Y | -
+ActTSt2Loop | 2 | Liora_ActTSt2a1 | Y | Y | -
+ActTSt2Loop | 3 | Liora_ActTSt2d1 | Y | Y | -
+ActTSt2Loop | 4 | Liora_ActTSt2a2 | Y | Y | -
+ActTSt2Loop | 5 | Liora_ActTSt2a3 | Y | Y | -
+ActTSt2Loop | 6 | Liora_ActTSt2a4 | Y | Y | -
+ActTSt2Loop | 7 | Liora_ActTSt2d4 | Y | Y | -
+ActTSt2Loop | 8 | Liora_ActTSt2a5aLoop | Y | Y | -
+ActTSt2Loop | 9 | Liora_ActTSt2a5bLoop | Y | Y | -
+ActTSt2Smalltheater | 1 | Liora_ActTSt2d0 | Y | Y | -
+ActTSt2Smalltheater | 2 | Liora_ActTSt2a1 | Y | Y | -
+ActTSt2Smalltheater | 3 | Liora_ActTSt2d1 | Y | Y | -
+ActTSt2Smalltheater | 4 | Liora_ActTSt2a2 | Y | Y | -
+ActTSt2Smalltheater | 5 | Liora_ActTSt2a3 | Y | Y | -
+ActTSt2Smalltheater | 6 | Liora_ActTSt2a4 | Y | Y | -
+ActTSt2Smalltheater | 7 | Liora_ActTSt2d4 | Y | Y | -
+ActTSt2Smalltheater | 8 | Liora_ActTSt2a5aSmalltheater | Y | Y | -
+ActTSt2Smalltheater | 9 | Liora_ActTSt2a5bSmalltheater | Y | Y | -
+ActTSt2Universe | 1 | Liora_ActTSt2d0 | Y | Y | -
+ActTSt2Universe | 10 | Liora_ActTSt2d5Universe | Y | Y | -
+ActTSt2Universe | 2 | Liora_ActTSt2a1 | Y | Y | -
+ActTSt2Universe | 3 | Liora_ActTSt2d1 | Y | Y | -
+ActTSt2Universe | 4 | Liora_ActTSt2a2 | Y | Y | -
+ActTSt2Universe | 5 | Liora_ActTSt2a3 | Y | Y | -
+ActTSt2Universe | 6 | Liora_ActTSt2a4 | Y | Y | -
+ActTSt2Universe | 7 | Liora_ActTSt2d4 | Y | Y | -
+ActTSt2Universe | 8 | Liora_ActTSt2a5aUniverse | Y | Y | -
+ActTSt2Universe | 9 | Liora_ActTSt2a5bUniverse | Y | Y | -
+ActTSt3 | 1 | Liora_ActTSt3d0 | Y | Y | -
+ActTSt3 | 2 | Liora_ActTSt3a1 | Y | Y | -
+ActTSt3 | 3 | Liora_ActTSt3d1 | Y | Y | -
+ActUSt1 | 1 | Liora_ActUSt1d0 | Y | Y | -
+ActUSt1 | 2 | Liora_ActUSt1a1 | Y | Y | -
+ActUSt1 | 3 | Liora_ActUSt1d1 | Y | Y | -
+ActUSt1 | 4 | Liora_ActUSt1a2 | Y | - | -
+ActUSt1 | 5 | Liora_ActUSt1d2 | Y | Y | -
+ActUSt1 | 6 | Liora_ActUSt1a3 | Y | - | -
+ActUSt1 | 7 | Liora_ActUSt1d3 | Y | Y | -
+ActUSt21 | 1 | Liora_ActUSt21d0 | Y | Y | -
+ActUSt21 | 2 | Liora_ActUSt21a1 | Y | - | -
+ActUSt21 | 3 | Liora_ActUSt21d1 | Y | Y | -
+ActUSt21 | 4 | Liora_ActUSt21a2 | Y | - | -
+ActUSt21 | 5 | Liora_ActUSt21d2 | Y | Y | -
+ActUSt21 | 6 | Liora_ActUSt21d3 | Y | Y | -
+ActUSt22 | 1 |  | - | - | -
+ActUSt22 | 2 | Liora_ActUSt22a1 | Y | - | -
+ActUSt22 | 3 |  | - | - | -
+AutomataVideo | 1 | Liora_Act0St2a1Automata | - | - | -
+FestivalCoop | 1 | Liora_Act7St1a2 | Y | Y | -
+FestivalCoop | 2 | Liora_Act7St1a4 | Y | Y | -
+
+# ===== REACHABILITY =====
+# GameStage total: 60
+# GameAct jumpable: 57
+# ORPHAN (in GameStage, not in any Act): 4
+#   ORPHAN ActTLoopending
+#   ORPHAN ActTSmalltheaterending
+#   ORPHAN ActTUniverseending
+#   ORPHAN DemoMedley
+# PATTERN_ONLY (has pattern, not in GameStage): 1
+#   PATTERN_ONLY ActUSt21
+
+SUMMARY: parts=403 Normal=338 Hard=327 Extreme=0 onlyNormal=11

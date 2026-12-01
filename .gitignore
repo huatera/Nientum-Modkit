@@ -1,0 +1,21 @@
+# build output
+bin/
+obj/
+
+# game assemblies (copyrighted, copy locally)
+Lib/
+*.dll
+*.pdb
+
+# local
+*.user
+.vs/
+.idea/
+
+# game files
+Game/
+Nientum_Data/
+*.exe
+
+# temp
+*.log
