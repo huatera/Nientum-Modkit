@@ -47,6 +47,8 @@ dotnet build -c Release
 
 产物在 `bin/Release/<项目名>.dll`，复制到 `BepInEx/plugins/` 即可。
 
+完整套件 Release `v1.2.0` 的 8 个插件均按游戏 Build 26614335 的 `Assembly-CSharp.dll` 构建。`NientumBypass` 与 `NientumOfflineEmbedded` 会拦截部分相同方法，请勿同时安装这两个插件。离线插件嵌入仓库中的脱敏样本数据，不使用本机 HAR 或真实 token。
+
 ### 依赖 DLL
 
 各项目 `Lib/` 目录需从游戏 `Nientum_Data/Managed/` 拷贝：
@@ -81,7 +83,7 @@ UnityEngine.TextRenderingModule.dll
 | `User.UpdateInitialInfo(Action<bool>)` | 从内嵌 JSON 构造 Items/Products/Tracks/ItemUnlocks/UserItems |
 | `User.GetTrackAsync(Action)` | 从内嵌 JSON 注入自由选曲曲目 |
 
-内嵌数据来自真实抓包（HAR 提取），`Resources/offline_data.json`（约 75 KB），编译时作为 `EmbeddedResource` 打包。
+编译时将仓库内 `docs/offline_data_sample.json`（认证 token 已替换为占位符）作为 `EmbeddedResource` 打包。该样本保留离线初始化所需的数据结构，不包含真实认证凭据。
 
 数据结构（服务器 `/api/initialinfo` 响应）：
 
