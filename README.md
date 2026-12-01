@@ -15,6 +15,8 @@
 | `NientumChapterJump` | 4.0.0 | 章节跳转 / 无敌 / 自由摄像机 | `F9` `F6` `F7` |
 | `NientumSpeed` | 1.0.0 | 倍速播放（**实验性**） | `PageUp/Down/Home` |
 | `NientumBypass` | 1.1.0 | 版本绕过 + 谱面扫描工具（研究用） | — |
+| `NientumPathProbe` | 1.0.0 | 输出 BepInEx、运行时和 Doorstop 路径信息（诊断用） | — |
+| `NientumResourceProbe` | 3.1.0 | 枚举游戏已初始化的 Addressables 资源位置（只读模式） | — |
 
 ### 快捷键总表
 
@@ -146,6 +148,16 @@ FMOD 的 pitch 同步改变播放速度和 timeline 推进，因此谱面时间�
 - **谱面扫描器**：遍历 `GamePartTableDataHolder`，输出每个 part 的 Normal/Hard/Extreme 谱面是否存在，并分析可达性
   - 报告写入 `BepInEx/nientum_pattern_report.txt`
   - 开关：`Plugin.EnablePatternScan`
+
+### NientumPathProbe（诊断工具）
+
+启动时把 BepInEx 路径、运行时目录、系统区域设置及 Doorstop 环境变量写入 BepInEx 日志。Doorstop 环境变量可能包含本机路径；日志仅用于本地诊断，分享前请检查并删去用户名、目录等个人信息。
+
+### NientumResourceProbe（只读资源目录探测）
+
+启动约 6 秒后枚举**游戏已经初始化**的 Addressables locators，并在 BepInEx 根目录写入 `nientum_probe_full.csv` 和 `nientum_probe_failed.csv`。默认不调用 Addressables 初始化、不加载资源，也不扫描 `StreamingAssets` 裸 AssetBundle；如果游戏尚未初始化 locators，插件会记录提示并停止。这样可避免插件为获取目录而触发远程 catalog 初始化。资源键和 InternalId 仍可能包含本机路径或远端地址，报告应保留在本地，分享前先检查。
+
+完整源码、依赖准备和限制见 [`docs/probe-plugins.md`](docs/probe-plugins.md)。网络请求 Sniffer 未收录：原始实现会记录认证头、设备标识、请求正文及响应正文，因此不适合直接发布或默认使用。本仓库不包含 HAR、抓包日志或真实令牌。
 
 ---
 
@@ -335,6 +347,8 @@ src/
   NientumOfflineEmbedded/   离线登录
   NientumSpeed/             倍速（实验性）
   NientumBypass/            版本绕过 + 谱面扫描
+  NientumPathProbe/         BepInEx 与运行时路径诊断
+  NientumResourceProbe/     已初始化 Addressables 目录探测
 docs/
   nientum_pattern_report.txt   谱面扫描报告
 ```
