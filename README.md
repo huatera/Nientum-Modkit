@@ -151,6 +151,19 @@ FMOD 的 pitch 同步改变播放速度和 timeline 推进，因此谱面时间�
 
 ## 逆向分析成果
 
+### 本地自由模式曲谱资源盘点
+
+仓库提供 `tools/scan_freeplay_catalog.py`，可离线读取游戏 ZIP、解压后的游戏目录或 `catalog.bin`，提取 Addressables 中登记的 `FreePlay_track` 曲谱键，并可与 `docs/offline_data_sample.json` 的曲目元数据对照。脚本只读本地文件，不发起网络请求，也不需要 HAR。
+
+```bash
+python tools/scan_freeplay_catalog.py "path/to/Nientum build.zip" \
+  --metadata docs/offline_data_sample.json \
+  --build 26614335 \
+  --output docs/freeplay_catalog_build_26614335.md
+```
+
+本仓库附带的 [Build 26614335 盘点结果](docs/freeplay_catalog_build_26614335.md) 找到 33 个曲谱资源键，其中 30 个能与内嵌曲目元数据对应；另外 3 个只有资源键（`test`、`testfreeplaymusic`、`theaterdoll`），不能仅凭资源存在就当成新增可玩曲目。该报告不代表服务器歌单，也不会自动修改离线插件数据。
+
 ### 游戏架构
 
 ```
